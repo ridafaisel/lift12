@@ -1,0 +1,16 @@
+{
+  "name": "Lift 12 Strength",
+  "short_name": "Lift 12",
+  "description": "12-week full-body strength and mobility program with progress tracking.",
+  "start_url": "./#today",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141516",
+  "theme_color": "#141516",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
